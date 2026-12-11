@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TetrisGfx/TetrisGfx.vcxproj" Id="b7e4d2c9-3a61-4f58-8e0b-1c9a7d6f2e84" />
+</Solution>

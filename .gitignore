@@ -1,0 +1,18 @@
+# Visual Studio 缓存与构建产物
+.vs/
+x64/
+*.user
+*.suo
+*.ilk
+*.pdb
+*.obj
+*.tlog
+*.log
+*.idb
+*.ipdb
+*.iobj
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
